@@ -92,7 +92,7 @@ The relay module acts as a hardware-level protection unit. When abnormal current
 ---
 
 ## 👤 Author
-**Sachin Deepak S**  
+**Rohith P**  
 Department of Electronics and Communication Engineering  
 M. Kumarasamy College of Engineering  
 
